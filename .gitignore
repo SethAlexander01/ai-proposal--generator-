@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+
+# next build output
+.next/
+out/
+dist/
+
+# env & local
+.env*
+*.log
+.DS_Store
+
+# tailwind standalone output (if you created it)
+styles/output.css
